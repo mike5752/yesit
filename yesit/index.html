@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Estilo Ríos - barberia </title>
+  <style>
+    :root {
+  --accent: #c2185b;
+  --bg: #f7f7fa;
+  --card: #fff;
+  --muted: #666;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: #222;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header {
+  background: linear-gradient(90deg, var(--accent), #9c1450);
+  color: white;
+  padding: 20px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.brand img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #eee;
+}
+
+nav a {
+  color: white;
+  margin-left: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--accent);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #ddd;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 20px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <img src="logo.png" alt="Logo Estilo Ríos" id="logoPlaceholder">
+      <div>
+        <h1>Estilo Ríos</h1>
+        <p>Peluquería profesional en Bolivia</p>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <div class="text">
+        <h2>Tu estilo, nuestra pasión </h2>
+        <p>En Estilo Ríos transformamos tu look con cortes modernos, tintes profesionales y atención personalizada.</p>
+        <a href="#contacto" class="btn">Reserva tu cita</a>
+      </div>
+      <div class="hero-img">
+        <img src="hero.jpg" alt="Foto principal de la peluquería">
+      </div>
+    </section>
+
+    <section id="servicios" class="card">
+      <h3>Servicios</h3>
+      <div class="features">
+        <div>
+          <h4>Corte de cabello</h4>
+          <p>Para damas, caballeros y niños. Estilos modernos o clásicos, tú eliges.</p>
+        </div>
+        <div>
+          <h4>Tinte profesional</h4>
+          <p>Colores vibrantes y naturales con productos de calidad.</p>
+        </div>
+        <div>
+          <h4>Peinados y tratamientos</h4>
+          <p>Perfecto para eventos, bodas o simplemente para consentirte.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="card">
+      <h3>Galería</h3>
+      <p>CORTES DE VARON.</p>
+      <div class="gallery">
+        <img src="galeria1.jpg" alt="Foto 1">
+        <img src="galeria2.jpg" alt="Foto 2">
+        <img src="galeria3.jpg" alt="Foto 3">
+        <img src="galeria4.jpg" alt="Foto 4">
+      </div>
+    </section>
+    <section id="galeria" class="card">
+      <p>CORTES DE NIÑOS.</p>
+      <div class="gallery">
+        <img src="niño1.jpeg" alt="Foto 1">
+        <img src="niño2.jpeg" alt="Foto 2">
+        <img src="niño3.jpeg" alt="Foto 3">
+        <img src="niño4.jpeg" alt="Foto 4">
+        <img src="niño5.jpeg" alt="Foto 5">
+
+      </div>
+    </section>
+
+<section id="galeria" class="card">
+      <p>CORTES DE DAMA.</p>
+      <div class="gallery">
+        <img src="corte1.jpeg" alt="Foto 1">
+        <img src="corte2.jpeg" alt="Foto 2">
+        <img src="corte3.jpeg" alt="Foto 3">
+        <img src="corte4.jpeg" alt="Foto 4">
+        <img src="corte5.jpeg" alt="Foto 5">
+
+      </div>
+    </section>
+    <section id="galeria" class="card">
+      <p>TINTES.</p>
+      <div class="gallery">
+        <img src="tinte1.jpeg" alt="Foto 1">
+        <img src="tinte2.jpeg" alt="Foto 2">
+        <img src="tinte3.jpeg" alt="Foto 3">
+        <img src="tinte4.jpeg" alt="Foto 4">
+        <img src="tinte5.jpeg" alt="Foto 5">
+        <img src="tinte6.jpeg" alt="Foto 6">
+        <img src="tinte7.jpeg" alt="Foto 7">
+        <img src="tinte8.jpeg" alt="Foto 8">
+        <img src="tinte9.jpeg" alt="Foto 9">
+        <img src="tinte10.jpeg" alt="Foto 10">
+        <img src="tinte11.jpeg" alt="Foto 11">
+        <img src="tinte12.jpeg" alt="Foto 12">
+        <img src="tinte13.jpeg" alt="Foto 13">
+      </div>
+    </section>
+
+    <section id="contacto" class="card">
+      <h3>Contacto</h3>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Dirección:</strong> Calle phigo #1054, La Paz , El Alto </p>
+          <p><strong>Teléfono:</strong> (+591) 75274985</p>
+          <p><strong>Email:</strong> <a href="mailto:Peluqueriarios6gmail.com">Peluqueriarios6gmail.com</a></p>
+
+          <h4>Redes Sociales</h4>
+          <ul>
+            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+            <li><a href="https://wa.me/59175274985" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Tu nombre" required>
+          <input type="email" id="emailField" placeholder="Tu correo" required>
+          <textarea id="message" rows="4" placeholder="Tu mensaje"></textarea>
+          <button type="submit">Enviar mensaje</button>
+          <p id="formNotice"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Estilo Ríos — INTITUTO TECNOLOGICO "DON BOSCO"
+    </footer>
+  </main>
+
+  <script>
+    // Mostrar año actual
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Simulación de formulario
+document.getElementById("contactForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = document.getElementById("name").value || "Amigo/a";
+  document.getElementById("formNotice").textContent =
+    `Gracias ${name}, tu mensaje ha sido enviado.`;
+});
+  </script>
+</body>
+</html>
